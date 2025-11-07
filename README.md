@@ -27,17 +27,15 @@ The app uses a **Flask backend** for computation and **Flutter frontend** for UI
 
 
 
-## Screenshots
-
-| Home Screen | Listening | Result |
-|--------------|------------|--------|
-| ![Home](frontend/screenshots/home_screen.png) | ![Listening](frontend/screenshots/listening.png) | ![Result](frontend/screenshots/result.png) |
-
-
-
 ## Setup Guide
 
-### 🔹 Backend (Flask)
+### Frontend (Flutter - Dart)
+
+flutter clean
+flutter pub get
+flutter run
+
+###  Backend (python - Flask)
 
 cd backend
 python -m venv venv
