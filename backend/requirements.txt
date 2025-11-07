@@ -1,0 +1,5 @@
+﻿Flask==3.0.3
+flask-cors==4.0.1
+sympy==1.13.1
+numerizer==0.2.3
+gunicorn==20.1.0
